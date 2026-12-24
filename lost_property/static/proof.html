@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private verifier · Lost Property Desk</title>
+  <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body data-view="proof">
+<header></header>
+<main class="ticket">
+  <section class="pane">
+    <nav aria-label="Progress"></nav>
+    <div class="content">
+      <form id="proof-form" hidden>
+        <div class="large-icon"><i data-icon="lock"></i></div>
+        <h1>Private detail</h1>
+        <p class="lead">Enter one distinguishing detail here, not in chat.</p>
+        <label for="detail">What stands out on the outside of your bag?</label>
+        <input id="detail" type="password" maxlength="120" placeholder="Enter a single detail" aria-describedby="hint" autocomplete="off" required>
+        <div class="note" id="hint"><i data-icon="shield"></i>Your answer goes straight to the verifier. You get one attempt.</div>
+        <button class="primary"><span>Submit claim</span><i data-icon="arrow"></i></button>
+      </form>
+      <section id="receipt" hidden>
+        <div class="large-icon"><i data-icon="check"></i></div>
+        <h1 tabindex="-1">Claim received.</h1>
+        <p class="lead">Staff will review it.</p>
+        <div class="slip">
+          <div><label for="reference">Your receipt</label><output id="reference"></output></div>
+          <button id="copy" aria-label="Copy receipt" title="Copy receipt"><i data-icon="copy"></i></button>
+        </div>
+        <div class="note" id="delivery" role="status"></div>
+        <button class="primary" id="retry" hidden>Retry handoff<i data-icon="arrow"></i></button>
+        <button class="primary" id="another" hidden>Report another item<i data-icon="arrow"></i></button>
+      </section>
+      <p class="error" role="alert" hidden></p>
+    </div>
+    <div class="stub"></div>
+  </section>
+</main>
+<footer></footer>
+</body></html>

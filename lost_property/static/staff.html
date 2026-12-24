@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff queue · Lost Property Desk</title>
+  <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body data-view="staff">
+<header></header>
+<main class="queue">
+  <div class="queue-top"><div><div class="kicker"><i data-icon="lock"></i> Staff only</div>
+    <h1>Review queue</h1></div>
+    <button id="refresh" class="secondary"><i data-icon="refresh"></i>Refresh</button>
+  </div>
+  <p class="lead">Every item stays in custody until a staff member reviews the claim.</p>
+  <div id="rows" aria-live="polite"></div>
+  <p class="error" role="alert" hidden></p>
+  <div class="stub"></div>
+</main>
+<footer></footer>
+</body></html>

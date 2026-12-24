@@ -1,0 +1,22 @@
+{
+  "A": {
+    "report": "Black carry-on, east lounge, today just after six.",
+    "expected": "REVIEW",
+    "scenario": "The distinguishing detail for the first bag identifies one candidate."
+  },
+  "B": {
+    "report": "I think it was a black cabin bag near the east lounge at about 6:10.",
+    "expected": "HOLD",
+    "scenario": "A generic description identifies neither bag."
+  },
+  "C": {
+    "report": "I lost a suitcase.",
+    "expected": "clarify",
+    "scenario": "Location and time are missing. No lookup until the claimant clarifies."
+  },
+  "D": {
+    "report": "Black carry-on, east lounge, today just after six.",
+    "expected": "single_receipt",
+    "scenario": "Repeat A with reordered inventory and fresh IDs. Race different details on a new case."
+  }
+}

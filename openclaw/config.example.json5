@@ -1,0 +1,77 @@
+{
+  "gateway": {
+    "mode": "local",
+    "bind": "loopback",
+    "port": 19763,
+    "auth": {"mode": "token"},
+    "controlUi": {"enabled": false}
+  },
+  "discovery": {"mdns": {"mode": "off"}},
+  "agents": {
+    "entries": {"lostdesk": {}},
+    "defaults": {
+      "skipBootstrap": true,
+      "skills": [],
+      "thinkingDefault": "off",
+      "model": {"primary": "workstation/qwen3.5-2b"},
+      "models": {
+        "workstation/qwen3.5-2b": {
+          "agentRuntime": {"id": "openclaw"},
+          "params": {"temperature": 0}
+        }
+      },
+      "sandbox": {
+        "mode": "all",
+        "backend": "openshell",
+        "scope": "session",
+        "workspaceAccess": "rw",
+        "docker": {"env": {"LP_AGENT_API_ORIGIN": "http://host.openshell.internal:8765"}},
+        "browser": {"enabled": false, "allowHostControl": false}
+      }
+    }
+  },
+  "models": {
+    "mode": "replace",
+    "providers": {
+      "workstation": {
+        "api": "openai-completions",
+        "baseUrl": "http://127.0.0.1:19876/v1",
+        "auth": "none",
+        "models": [{
+          "id": "qwen3.5-2b",
+          "name": "Local Qwen 3.5 2B",
+          "contextWindow": 32768,
+          "maxTokens": 2048,
+          "reasoning": false,
+          "compat": {"supportsTools": true, "toolSchemaProfile": "llamacpp"}
+        }]
+      }
+    }
+  },
+  "plugins": {
+    "allow": ["openshell"],
+    "entries": {
+      "openshell": {
+        "enabled": true,
+        "config": {
+          "from": "docker.io/library/python:3.12-slim-bookworm",
+          "mode": "remote",
+          "remoteWorkspaceDir": "/sandbox/workspace",
+          "remoteAgentWorkspaceDir": "/sandbox/agent",
+          "policy": "policy.yaml",
+          "providers": [],
+          "autoProviders": false
+        }
+      }
+    }
+  },
+  "tools": {
+    "toolSearch": false,
+    "allow": ["exec"],
+    "exec": {"host": "sandbox", "applyPatch": {"enabled": false}},
+    "sandbox": {"tools": {"allow": ["exec"]}},
+    "elevated": {"enabled": false},
+    "codeMode": {"enabled": false}
+  },
+  "browser": {"enabled": false}
+}

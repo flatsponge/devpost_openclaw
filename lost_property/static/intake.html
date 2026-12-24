@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a lost item · Lost Property Desk</title>
+  <link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body data-view="intake">
+<header></header>
+<main class="ticket">
+  <section class="pane">
+    <nav aria-label="Progress"></nav>
+    <div class="content">
+      <form id="report-form">
+        <h1>Lost something?</h1>
+        <p class="lead" id="lead">Describe where and when you lost it.</p>
+        <div class="field-title">
+          <label for="report">Your report</label>
+          <button type="button" class="example" id="example"><i data-icon="wand"></i>Use example</button>
+        </div>
+        <div class="textarea">
+          <textarea id="report" maxlength="400" required aria-describedby="hint" placeholder="I left a black carry-on in the east lounge just after six…"></textarea>
+          <span id="counter">0 / 400</span>
+        </div>
+        <div class="note" id="hint"><i data-icon="shield"></i>Keep identifying details for the private step.</div>
+        <button class="primary" id="report-submit"><span>Continue</span><i data-icon="arrow"></i></button>
+      </form>
+      <section id="follow-up" hidden>
+        <div class="large-icon"><i data-icon="chat"></i></div>
+        <h1>One more thing.</h1>
+        <p id="question" class="lead" tabindex="-1"></p>
+        <div class="note"><i data-icon="shield"></i>Only the private verifier will check your answer.</div>
+        <a class="primary" href="/proof">Enter private detail<i data-icon="arrow"></i></a>
+      </section>
+      <p class="error" role="alert" hidden></p>
+    </div>
+    <div class="stub"></div>
+  </section>
+</main>
+<footer></footer>
+</body></html>

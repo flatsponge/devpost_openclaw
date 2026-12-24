@@ -1,0 +1,14 @@
+{
+  "openclaw": "2026.12.19",
+  "openshell": "0.1.11",
+  "model": "qwen3.5-2b",
+  "run_id": "950351b6c372d1d9cef0f959",
+  "command": "make record",
+  "artifact": "bundle.json",
+  "gates": {
+    "gateway": "PASS",
+    "allow": "PASS",
+    "deny": "PASS",
+    "custody": "PASS"
+  }
+}

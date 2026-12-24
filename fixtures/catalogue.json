@@ -1,0 +1,23 @@
+[
+  {
+    "label": "A",
+    "kind": "carry_on",
+    "color": "black",
+    "zone": "east_lounge",
+    "found_at_utc": "2026-12-23T17:10:00Z"
+  },
+  {
+    "label": "B",
+    "kind": "carry_on",
+    "color": "black",
+    "zone": "east_lounge",
+    "found_at_utc": "2026-12-23T17:15:00Z"
+  },
+  {
+    "label": "C",
+    "kind": "carry_on",
+    "color": "black",
+    "zone": "west_desk",
+    "found_at_utc": "2026-12-23T12:05:00Z"
+  }
+]

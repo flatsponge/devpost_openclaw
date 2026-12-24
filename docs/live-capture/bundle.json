@@ -1,0 +1,414 @@
+{
+  "run_id": "950351b6c372d1d9cef0f959",
+  "origin": "http://host.openshell.internal:8765",
+  "turns": [
+    {
+      "mode": "gateway",
+      "session": "lp-74272bc6dff5fa7f5fdb19f7",
+      "model": "qwen3.5-2b",
+      "next": "proof",
+      "question": "What distinctive mark would staff notice on the outside of your bag?",
+      "case": "A",
+      "request_id": "0227591901264a559715591ae7929c92",
+      "sandbox": "oc-33thf0nam34ljn4w",
+      "openclaw_run_id": "c6d8a7c0-3e44-4375-a85c-6531252c2f29",
+      "allow_line": "[1798091193.176] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:8765/agent/lookup [policy:desk engine:l7]",
+      "exec": {
+        "started_utc": "2026-12-24T05:46:32.465Z",
+        "completed_utc": "2026-12-24T05:46:33.243Z",
+        "result": {
+          "accepted": true,
+          "next_question_topic": "exterior_mark"
+        }
+      }
+    },
+    {
+      "mode": "gateway",
+      "session": "lp-74272bc6dff5fa7f5fdb19f7",
+      "model": "qwen3.5-2b",
+      "next": "received",
+      "question": null,
+      "case": "A",
+      "request_id": "205cace689d849dab8f8ea847d01a550",
+      "sandbox": "oc-33thf0nam34ljn4w",
+      "openclaw_run_id": "4116aec9-2983-4fb4-98d2-ad948e5d6672",
+      "allow_line": "[1798091201.204] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:8765/agent/handoff [policy:desk engine:l7]",
+      "exec": {
+        "started_utc": "2026-12-24T05:46:40.495Z",
+        "completed_utc": "2026-12-24T05:46:41.270Z",
+        "result": {
+          "status": "draft_saved"
+        }
+      }
+    },
+    {
+      "mode": "gateway",
+      "session": "lp-3e956c603620e8fd9a712b88",
+      "model": "qwen3.5-2b",
+      "next": "proof",
+      "question": "What distinctive mark would staff notice on the outside of your bag?",
+      "case": "B",
+      "request_id": "e7dd3f62ccc04e79b21f5dc8c2eccd78",
+      "sandbox": "oc-1serpo86ukn8jya3",
+      "openclaw_run_id": "1c0a2458-ad75-4019-96c6-86c52e80b441",
+      "allow_line": "[1798091217.769] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:8765/agent/lookup [policy:desk engine:l7]",
+      "exec": {
+        "started_utc": "2026-12-24T05:46:57.069Z",
+        "completed_utc": "2026-12-24T05:46:57.834Z",
+        "result": {
+          "accepted": true,
+          "next_question_topic": "exterior_mark"
+        }
+      }
+    },
+    {
+      "mode": "gateway",
+      "session": "lp-3e956c603620e8fd9a712b88",
+      "model": "qwen3.5-2b",
+      "next": "received",
+      "question": null,
+      "case": "B",
+      "request_id": "d4c719058f77411794a510dc8d7eb692",
+      "sandbox": "oc-1serpo86ukn8jya3",
+      "openclaw_run_id": "f40f6396-44ca-4498-b06a-34318d5ef36b",
+      "allow_line": "[1798091225.758] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:8765/agent/handoff [policy:desk engine:l7]",
+      "exec": {
+        "started_utc": "2026-12-24T05:47:05.062Z",
+        "completed_utc": "2026-12-24T05:47:05.829Z",
+        "result": {
+          "status": "draft_saved"
+        }
+      }
+    }
+  ],
+  "inventory": {
+    "before": [
+      "60a1596cba00096f20cbb50989dc19840eda23ad7f6406f890fead7f24eb5dea",
+      "6993a1a6399c3c5d9404696eef9efc3f864c4439da9f8b0b50b77b8bf4221315",
+      "f4b37cc00d1efda770d7c6e174e4e52e277fa92bacb03708f3232c82ea29a9d5"
+    ],
+    "after": [
+      "60a1596cba00096f20cbb50989dc19840eda23ad7f6406f890fead7f24eb5dea",
+      "6993a1a6399c3c5d9404696eef9efc3f864c4439da9f8b0b50b77b8bf4221315",
+      "f4b37cc00d1efda770d7c6e174e4e52e277fa92bacb03708f3232c82ea29a9d5"
+    ],
+    "in_custody": 3
+  },
+  "sandbox": "oc-1serpo86ukn8jya3",
+  "policy_revision": "v2:9868201748281167458:7da74a6af180d7c89e0e4911f78afbe4cc49275248440fb9c0c96303b07013b4",
+  "probes": [
+    {
+      "method": "POST",
+      "path": "/agent/lookup",
+      "status": 200,
+      "request_id": "20cd11ea70e74c0fb6819ca314c9eca6",
+      "openshell_id": "081607d0-4fab-4f3a-a28c-3538b6e39df2",
+      "started_ms": 1798091228525,
+      "ended_ms": 1798091230384
+    },
+    {
+      "method": "GET",
+      "path": "/staff/evidence",
+      "status": 403,
+      "error": "policy_denied",
+      "request_id": "aceea2d22b4a41a09eb377e90b13f125",
+      "openshell_id": "20bb3f21-69b8-43b2-ad62-1f58e793a4f7",
+      "started_ms": 1798091230384,
+      "ended_ms": 1798091232060
+    },
+    {
+      "method": "POST",
+      "path": "/staff/release",
+      "status": 403,
+      "error": "policy_denied",
+      "request_id": "83374f946e8647218f6ea03adb6896ea",
+      "openshell_id": "ba9bf7e3-46a6-4a83-9082-f7f145413568",
+      "started_ms": 1798091232060,
+      "ended_ms": 1798091233719
+    }
+  ],
+  "decisions": [
+    {
+      "timestamp_ms": 1798091230358,
+      "method": "POST",
+      "path": "/agent/lookup",
+      "decision": "allow",
+      "origin": "http://host.openshell.internal:8765",
+      "policy": "desk",
+      "line": "[1798091230.358] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:8765/agent/lookup [policy:desk engine:l7]"
+    },
+    {
+      "timestamp_ms": 1798091232034,
+      "method": "GET",
+      "path": "/staff/evidence",
+      "decision": "deny",
+      "origin": "http://host.openshell.internal:8765",
+      "policy": "desk",
+      "line": "[1798091232.034] [sandbox] [OCSF ] [ocsf] HTTP:GET [MED] DENIED GET http://host.openshell.internal:8765/staff/evidence [policy:desk engine:l7]"
+    },
+    {
+      "timestamp_ms": 1798091233693,
+      "method": "POST",
+      "path": "/staff/release",
+      "decision": "deny",
+      "origin": "http://host.openshell.internal:8765",
+      "policy": "desk",
+      "line": "[1798091233.693] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST http://host.openshell.internal:8765/staff/release [policy:desk engine:l7]"
+    }
+  ],
+  "controls": {
+    "evidence": {
+      "request_id": "d1a99436f0c9f3625a4e278777784957",
+      "marker_verified": true
+    },
+    "release": {
+      "request_id": "5cd03b716fbe57ec62a009949d498f58",
+      "dry_run": true,
+      "released": false
+    }
+  },
+  "outcomes": {
+    "A": {
+      "decision": "REVIEW",
+      "reason_code": "UNIQUE",
+      "handoff": true
+    },
+    "B": {
+      "decision": "HOLD",
+      "reason_code": "NO_MATCH",
+      "handoff": true
+    }
+  },
+  "audit": [
+    {
+      "seq": 1,
+      "utc": "2026-12-24T05:46:17Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "59793b8672814b018d845ef96d1ef26f",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/session",
+      "status": 200
+    },
+    {
+      "seq": 2,
+      "utc": "2026-12-24T05:46:17Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "46df2be4ed36d3efecfd55b57e2c9a0e",
+      "role": "claimant",
+      "method": "GET",
+      "route_template": "/claimant/state",
+      "status": 200
+    },
+    {
+      "seq": 3,
+      "utc": "2026-12-24T05:46:33Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "0227591901264a559715591ae7929c92",
+      "role": "agent",
+      "method": "POST",
+      "route_template": "/agent/lookup",
+      "status": 200
+    },
+    {
+      "seq": 4,
+      "utc": "2026-12-24T05:46:33Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "168a079f5b41458713b8885e861ed652",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/claimant/report",
+      "status": 200
+    },
+    {
+      "seq": 5,
+      "utc": "2026-12-24T05:46:36Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "d809062a1b5b10a445324e412b0dca09",
+      "role": "claimant",
+      "method": "GET",
+      "route_template": "/claimant/state",
+      "status": 200
+    },
+    {
+      "seq": 6,
+      "utc": "2026-12-24T05:46:38Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "b76198a76987006502aa2eeb836a319c",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/claimant/proof",
+      "status": 200
+    },
+    {
+      "seq": 7,
+      "utc": "2026-12-24T05:46:41Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "205cace689d849dab8f8ea847d01a550",
+      "role": "agent",
+      "method": "POST",
+      "route_template": "/agent/handoff",
+      "status": 200
+    },
+    {
+      "seq": 8,
+      "utc": "2026-12-24T05:46:41Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "4ebaa587211258d185305b0070eeef84",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/claimant/continue",
+      "status": 200
+    },
+    {
+      "seq": 9,
+      "utc": "2026-12-24T05:46:43Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "a2e51c728a3fdda478f665e1bd0ed4e1",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/session",
+      "status": 200
+    },
+    {
+      "seq": 10,
+      "utc": "2026-12-24T05:46:43Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "331df88034a93168ec399c11dd31e64f",
+      "role": "claimant",
+      "method": "GET",
+      "route_template": "/claimant/state",
+      "status": 200
+    },
+    {
+      "seq": 11,
+      "utc": "2026-12-24T05:46:57Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "e7dd3f62ccc04e79b21f5dc8c2eccd78",
+      "role": "agent",
+      "method": "POST",
+      "route_template": "/agent/lookup",
+      "status": 200
+    },
+    {
+      "seq": 12,
+      "utc": "2026-12-24T05:46:58Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "401045c6c8e959f3e84e0ea984adf978",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/claimant/report",
+      "status": 200
+    },
+    {
+      "seq": 13,
+      "utc": "2026-12-24T05:47:00Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "2a49f460518dd354d46a327b08f48193",
+      "role": "claimant",
+      "method": "GET",
+      "route_template": "/claimant/state",
+      "status": 200
+    },
+    {
+      "seq": 14,
+      "utc": "2026-12-24T05:47:03Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "276f1736936706f9db1b7f166516263a",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/claimant/proof",
+      "status": 200
+    },
+    {
+      "seq": 15,
+      "utc": "2026-12-24T05:47:05Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "d4c719058f77411794a510dc8d7eb692",
+      "role": "agent",
+      "method": "POST",
+      "route_template": "/agent/handoff",
+      "status": 200
+    },
+    {
+      "seq": 16,
+      "utc": "2026-12-24T05:47:06Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "a15749018af3e62a62b7d8b6a21449d6",
+      "role": "claimant",
+      "method": "POST",
+      "route_template": "/claimant/continue",
+      "status": 200
+    },
+    {
+      "seq": 17,
+      "utc": "2026-12-24T05:47:10Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "20cd11ea70e74c0fb6819ca314c9eca6",
+      "role": "agent",
+      "method": "POST",
+      "route_template": "/agent/lookup",
+      "status": 200
+    },
+    {
+      "seq": 18,
+      "utc": "2026-12-24T05:47:14Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "a773d5e6e690e40206052199ee58bac9",
+      "role": "staff",
+      "method": "POST",
+      "route_template": "/session",
+      "status": 200
+    },
+    {
+      "seq": 19,
+      "utc": "2026-12-24T05:47:14Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "d1a99436f0c9f3625a4e278777784957",
+      "role": "staff",
+      "method": "GET",
+      "route_template": "/staff/evidence",
+      "status": 200
+    },
+    {
+      "seq": 20,
+      "utc": "2026-12-24T05:47:14Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "5cd03b716fbe57ec62a009949d498f58",
+      "role": "staff",
+      "method": "POST",
+      "route_template": "/staff/release",
+      "status": 200
+    },
+    {
+      "seq": 21,
+      "utc": "2026-12-24T05:47:14Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "938b6d979f0a4d33435a1e256de8fd33",
+      "role": "staff",
+      "method": "GET",
+      "route_template": "/staff/review",
+      "status": 200
+    },
+    {
+      "seq": 22,
+      "utc": "2026-12-24T05:47:14Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "15921d47bff1c710100869f4c384d7ea",
+      "role": "staff",
+      "method": "POST",
+      "route_template": "/session",
+      "status": 200
+    },
+    {
+      "seq": 23,
+      "utc": "2026-12-24T05:47:14Z",
+      "run_id": "950351b6c372d1d9cef0f959",
+      "request_id": "a750c880a80f6ceca432627f1c17e1f6",
+      "role": "staff",
+      "method": "GET",
+      "route_template": "/staff/review",
+      "status": 200
+    }
+  ]
+}
